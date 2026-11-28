@@ -1,5 +1,5 @@
-![session-pulse: see which Claude Code sessions are working, which are waiting for you, and which have stalled](assets/banner-light.svg#gh-light-mode-only)
-![session-pulse: see which Claude Code sessions are working, which are waiting for you, and which have stalled](assets/banner-dark.svg#gh-dark-mode-only)
+![session-pulse: see which Claude Code sessions are working, which are waiting for you, and which have stalled](assets/banner-light.png#gh-light-mode-only)
+![session-pulse: see which Claude Code sessions are working, which are waiting for you, and which have stalled](assets/banner-dark.png#gh-dark-mode-only)
 
 **Run several Claude Code sessions at once without losing track of them. session-pulse shows you, in every
 session, which ones are working, which are waiting for you, and which have gone quiet.**
@@ -9,7 +9,7 @@ session, which ones are working, which are waiting for you, and which have gone 
 [![license MIT](https://img.shields.io/badge/license-MIT-2E7D6B)](LICENSE)
 [![by SkillEra](https://img.shields.io/badge/by-SkillEra-22262B)](https://skillera.io)
 
-![A Claude Code session with session-pulse: a dim time under each message, and above the prompt a row listing every open session, one of them flagged in amber as quiet for 12 minutes](assets/preview.svg)
+![A Claude Code session with session-pulse: a dim time under each message, and above the prompt a row listing every open session, one of them flagged in amber as quiet for 12 minutes](assets/preview.png)
 
 ## Why you'll want it
 
