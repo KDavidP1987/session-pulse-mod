@@ -1,6 +1,7 @@
 {
   "name": "session-pulse-mod",
   "owner": { "name": "SkillEra IO, LLC", "url": "https://skillera.io" },
+  "metadata": { "description": "session-pulse, a Claude Code mod by SkillEra: message times and a status row for every open session." },
   "plugins": [
     {
       "name": "session-pulse",
