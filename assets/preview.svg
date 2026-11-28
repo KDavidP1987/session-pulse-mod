@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+  <title id="t">session-pulse in a Claude Code terminal</title>
+  <desc id="d">A Claude Code session. A dim time sits under the prompt and under the reply. Above the prompt box, a row lists every open session: this session replied at 14:32:05, three minutes ago; api-server has been quiet for 12 minutes, flagged in amber; docs-site is working; website replied 34 minutes ago.</desc>
+  <rect x="0.5" y="0.5" width="1199" height="559" rx="14" fill="#1A1D21" stroke="#3A3F46"/>
+  <!-- title bar -->
+  <rect x="1" y="1" width="1198" height="42" rx="13" fill="#262A30"/>
+  <rect x="1" y="30" width="1198" height="14" fill="#262A30"/>
+  <circle cx="30" cy="22" r="6.5" fill="#5A5F66"/><circle cx="52" cy="22" r="6.5" fill="#5A5F66"/><circle cx="74" cy="22" r="6.5" fill="#5A5F66"/>
+  <text x="600" y="27" text-anchor="middle" font-family="ui-sans-serif, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#9AA0A6">claude · billing-service</text>
+  <g font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace" font-size="17" fill="#E6E3DC" style="white-space:pre">
+    <text x="40" y="92"><tspan fill="#8A9096">&gt;</tspan> add a CSV export button to the invoices page</text>
+    <text x="40" y="118" fill="#7C828A">  14:31:52</text>
+    <text x="40" y="160"><tspan fill="#E6E3DC">●</tspan> I'll add the button to InvoiceToolbar and a /api/invoices/export route.</text>
+    <text x="40" y="186"><tspan fill="#8A9096">  ⎿</tspan>  Updated src/components/InvoiceToolbar.tsx with 14 additions</text>
+    <text x="40" y="212" fill="#7C828A">  14:31:58</text>
+    <text x="40" y="254"><tspan fill="#E6E3DC">●</tspan> Done. The button downloads the filtered invoices as CSV; tests pass.</text>
+    <text x="40" y="280" fill="#7C828A">  14:32:05</text>
+    <!-- prompt box -->
+    <rect x="28" y="316" width="1144" height="50" rx="6" fill="none" stroke="#4A5058"/>
+    <text x="48" y="348"><tspan fill="#8A9096">&gt;</tspan> <tspan fill="#E6E3DC">▍</tspan></text>
+    <!-- the session-pulse row -->
+    <text x="40" y="408" fill="#9AA0A6">⏱ this session: replied 14:32:05 (3m ago)</text>
+    <text x="40" y="436" fill="#E8A13F">  ⚠ api-server: quiet 12m (working 25m)</text>
+    <text x="40" y="464" fill="#9AA0A6">  docs-site: working 2m</text>
+    <text x="40" y="492" fill="#9AA0A6">  website: replied 14:01:44 (34m ago)</text>
+  </g>
+  <!-- callouts -->
+  <g font-family="ui-sans-serif, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    <line x1="150" y1="113" x2="840" y2="113" stroke="#2E7D6B" stroke-width="1.5" stroke-dasharray="3 5"/>
+    <rect x="850" y="98" width="300" height="28" rx="14" fill="#2E7D6B"/>
+    <text x="1000" y="117" text-anchor="middle" fill="#F2EFE9">a time under every message</text>
+    <line x1="470" y1="431" x2="840" y2="431" stroke="#E8A13F" stroke-width="1.5" stroke-dasharray="3 5"/>
+    <rect x="850" y="416" width="300" height="28" rx="14" fill="#E8A13F"/>
+    <text x="1000" y="435" text-anchor="middle" fill="#22262B">a stalled session, flagged</text>
+    <line x1="400" y1="464" x2="840" y2="464" stroke="#5A6F8F" stroke-width="1.5" stroke-dasharray="3 5"/>
+    <rect x="850" y="450" width="300" height="28" rx="14" fill="#1F3A5F"/>
+    <text x="1000" y="469" text-anchor="middle" fill="#F2EFE9">every open session, one row</text>
+  </g>
+</svg>

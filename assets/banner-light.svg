@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">session-pulse, a Claude Code mod by SkillEra</title>
+  <desc id="d">A pulse line runs across the banner: three beats in green for a session that is working, then a flat amber stretch marked quiet 12m, a session that has stalled.</desc>
+  <rect width="1200" height="300" fill="#F2EFE9"/>
+  <line x1="72" y1="0" x2="72" y2="300" stroke="#22262B" stroke-opacity="0.14" stroke-width="1"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#22262B">
+    <text x="96" y="118" font-size="56" font-weight="700" letter-spacing="-1.5">session<tspan font-weight="400">-pulse</tspan></text>
+    <text x="96" y="160" font-size="20" fill-opacity="0.72">See which Claude Code sessions are working, which are waiting for you, and which have stalled.</text>
+  </g>
+  <polyline fill="none" stroke="#2E7D6B" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
+    points="96,236 170,236 186,236 198,206 212,262 224,226 234,236 330,236 346,236 358,206 372,262 384,226 394,236 490,236 506,236 518,206 532,262 544,226 554,236 610,236"/>
+  <line x1="610" y1="236" x2="808" y2="236" stroke="#B9761A" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <circle cx="820" cy="236" r="6" fill="#B9761A"/>
+  <text x="840" y="242" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace" font-size="17" fill="#9A6213">⚠ quiet 12m</text>
+  <g text-anchor="end" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#22262B">
+    <text x="1104" y="72" font-size="15" fill-opacity="0.55">skillera.io</text>
+    <text x="1104" y="94" font-size="13" fill-opacity="0.45">a Claude Code mod</text>
+  </g>
+</svg>
